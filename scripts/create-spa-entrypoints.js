@@ -7,6 +7,21 @@ const sitemapPath = path.join(buildDirectory, 'sitemap.xml');
 const siteOrigin = 'https://www.mylogicstudio.com';
 
 const routeMetadata = {
+  '/bosroam': {
+    title: 'BosRoam | Boston events in English, Spanish and Chinese · MyLogix Studio',
+    description: 'BosRoam is a MyLogix Studio app for finding public events across Greater Boston by date, place, and interest, with English, Spanish, and Chinese views.',
+    keywords: 'BosRoam, Boston events, Greater Boston events, Boston weekend activities, Spanish Boston events, Chinese Boston events',
+    structuredData: {
+      '@context': 'https://schema.org',
+      '@type': 'WebApplication',
+      name: 'BosRoam',
+      url: 'https://bosroam.mylogicstudio.com/',
+      applicationCategory: 'LifestyleApplication',
+      operatingSystem: 'Web',
+      description: 'A multilingual Greater Boston event discovery app with date, place, category, and price filters.',
+      creator: { '@type': 'Organization', name: 'MyLogix Studio LLC', url: `${siteOrigin}/` }
+    }
+  },
   '/schoolaction': {
     title: 'SchoolAction | School notices made actionable',
     description: 'SchoolAction turns school notices into clear family actions, dates, questions, and editable English email drafts with Chinese and Spanish support.',

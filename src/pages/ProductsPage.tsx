@@ -85,6 +85,13 @@ const ProductsPage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <section className="section bosroam-product-section" id="bosroam" aria-labelledby="bosroam-product-title">
+        <div className="site-shell bosroam-product-card">
+          <div className="bosroam-product-visual" aria-hidden="true"><span className="bosroam-map-route" /><span className="bosroam-map-pin bosroam-map-pin-one" /><span className="bosroam-map-pin bosroam-map-pin-two" /><span className="bosroam-map-pin bosroam-map-pin-three" /><span className="bosroam-map-label">Boston · Cambridge · beyond</span></div>
+          <div className="bosroam-product-copy"><p className="eyebrow">Product 05 · Local discovery</p><h2 id="bosroam-product-title">BosRoam makes a Boston plan easier to find in your language.</h2><p>Explore public events across Greater Boston by date, place, and interest. English, Spanish, and Chinese views keep the essentials clear and link back to each event's original organizer.</p><div className="button-row"><Link className="button button-ink" to="/bosroam">Meet BosRoam <span aria-hidden="true">↗</span></Link><a className="text-link" href="https://bosroam.mylogicstudio.com/en">Open the app</a></div></div>
+        </div>
+      </section>
     </div>
   );
 };
